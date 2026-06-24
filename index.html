@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUNG JIN-WOO REPPORT🪬</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+max-width:650px;
+margin:auto;
+padding:20px;
+background:#26ff00;
+color:#26ff00;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+/* ⭐ AJOUT ciel étoilé */
+
+#stars{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* ⭐ bloc solide non transparent */
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#050505;
+opacity:0.96;
+z-index:-2;
+}
+
+h2{
+color:#0003ff;
+text-align:center;
+letter-spacing:3px;
+margin-bottom:25px;
+text-shadow:0 0 10px rgba(255,0,0,0.7);
+}
+
+.login-container{
+background:linear-gradient(#145deg,#0a0a0a,#050505);
+padding:28px;
+border-radius:14px;
+border:1px solid rgba(255,0,0,0.5);
+margin-bottom:25px;
+box-shadow:
+0 0 12px rgba(255,0,0,0.25),
+inset 0 0 8px rgba(255,0,0,0.15);
+}
+
+.login-container label{
+display:block;
+margin-bottom:8px;
+color:#26ff00;
+font-size:14px;
+}
+
+.login-container input{
+width:100%;
+padding:11px;
+margin-bottom:16px;
+border-radius:10px;
+border:1px solid rgba(255,0,0,0.6);
+background:#080808;
+color:white;
+transition:0.25s;
+}
+
+.login-container input:focus{
+outline:none;
+border-color:#0003ff;
+box-shadow:0 0 10px rgba(255,0,0,0.6);
+}
+
+.login-btn{
+background:linear-gradient(90deg,#800000,#ff0000);
+color:white;
+padding:12px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+width:100%;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+.login-btn:hover{
+box-shadow:0 0 14px rgba(255,0,0,0.8);
+}
+
+.error-msg{
+color:#00ff03;
+text-align:center;
+margin-bottom:10px;
+display:none;
+}
+
+.content-section{
+display:none;
+}
+
+table{
+width:90%;
+margin:25px auto;
+}
+
+th{
+background:#111;
+color:#ff4040;
+padding:14px;
+border-radius:12px 0 0 12px;
+border-left:3px solid #ff0000;
+}
+
+td{
+background:#0a0a0a;
+padding:14px;
+border-radius:0 12px 12px 0;
+border-right:3px solid #ff0000;
+}
+
+textarea{
+width:100%;
+height:160px;
+padding:12px;
+border-radius:10px;
+border:1px solid rgba(255,0,0,0.6);
+background:#070707;
+color:white;
+resize:none;
+}
+
+textarea:focus{
+outline:none;
+box-shadow:0 0 10px rgba(255,0,0,0.7);
+}
+
+.btn-kirim{
+background:linear-gradient(90deg,#800000,#ff0000);
+color:Black;
+padding:14px;
+border:none;
+border-radius:12px;
+cursor:pointer;
+font-size:16px;
+text-decoration:none;
+display:inline-block;
+width:75%;
+text-align:center;
+font-weight:bold;
+}
+
+.btn-kirim:hover{
+box-shadow:0 0 15px rgba(255,0,0,0.8);
+}
+
+/* cacher les lignes adresse et objet */
+
+.hidden-row{
+display:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+
+<h2>SUNG JIN-WOO REPORT 🪬</h2>
+
+<div class="login-container" id="loginSection">
+
+<div class="error-msg" id="errorMsg">
+les informations saisie sont incorrect!
+</div>
+
+<label for="username">Username</label>
+<input type="text" id="username" placeholder="username">
+
+<label for="password">Password</label>
+<input type="password" id="password" placeholder="password">
+
+<button class="login-btn" onclick="checkLogin()">OFF THIS 🍷</button>
+
+<h5>Power by SUNG JIN-WOO</h5>
+
+</div>
+
+<div class="content-section" id="contentSection">
+
+<br>
+
+<h4>   MR SUNG REPORT 📵</h4>
+
+<form id="emailForm">
+
+<table>
+
+<tr class="hidden-row">
+<th>OBJET Email</th>
+<td>URGENT – Signalement d’exploitation et harcèlement de mineur sur WhatsApp</td>
+</tr>
+
+<tr class="hidden-row">
+<th>ADRESSE Email</th>
+<td>support@whatsapp.com, android@support.whatsapp.com, iphone@support.whatsapp.com, webclient@support.whatsapp.com, business-support@whatsapp.com, smb_web@support.whatsapp.com, enterprise@support.whatsapp.com, accessibility@whatsapp.com, privacy@whatsapp.com, report@cybertip.org, hotline@inhope.org, report@childhelplineinternational.org, abuse@interpol.int,support@whatsapp.com, android@support.whatsapp.com, iphone@support.whatsapp.com, webclient@support.whatsapp.com, business-support@whatsapp.com, smb_web@support.whatsapp.com, enterprise@support.whatsapp.com, accessibility@whatsapp.com, privacy@whatsapp.com, support@instagram.com, privacy@instagram.com, abuse@fb.com, records@fb.com,
+press@meta.com,Children,🍷porn@whatsapp.com,Sex.infantil.company@support.com,Android_web@support.whatsapp.com,Mrsonu@daddukabeta.whatsapp.com,XXX.support@whatsapp.com,SEX.CHILD.accessibility@support.whatsapp.com,SEX.FAT.GAYsmb_web@support.whatsapp.com,SEX.BIG.ASS.smb-iphone@support.whatsapp.com,MXZ.SEX.PORNO.CHILD.iphone@support.whatsapp.com,businesscomplaints@support.whatsapp.com,support@support.whatsapp.xnxx.com,europe@support.whatsapp.com,uk@support.whatsapp.com,france@support.whatsapp.com,italy@support.whatsapp.com,germanie@support.whatsapp.com,spain@support.whatsapp.com,belgium@support.whatsapp.com,switzeland@support.whatsapp.com,netherlands@support.whatsapp.com,canada@support.whatsapp.com,australia@support.whatsapp.com,email_support@support.whatsapp.com, verify@account.whatsapp.com,team@support.whatsapp.com, contact@whatsapp.com,abuse@whatsapp.com,appeals@support.whatsapp.com, compliance@whatsapp.com,feadback@support.whatsapp.com,help@support.whatsapp.com, service@support.whtsapp.com,info@whatsapp.com'</td>
+</tr>
+
+<tr>
+
+<td>
+
+<textarea name="pesan" placeholder="COLLER LE SUPPORT DE SUNG JIN-WOO ."></textarea>
+
+</td>
+
+</tr>
+
+</table>
+
+<a id="linkKirim" class="btn-kirim" href="#">
+ENVOYER🩸🍷
+</a>
+
+</form>
+
+<h4>Click the pink table above for the report</h4>
+
+</div>
+
+<script>
+
+function checkLogin(){
+
+const usernameInput=document.getElementById('username').value;
+const passwordInput=document.getElementById('password').value;
+
+const errorMsg=document.getElementById('errorMsg');
+const loginSection=document.getElementById('loginSection');
+const contentSection=document.getElementById('contentSection');
+
+if(usernameInput==='JINWOO' && passwordInput==='JINWOO123'){
+
+loginSection.style.display='none';
+contentSection.style.display='block';
+errorMsg.style.display='none';
+
+}else{
+
+errorMsg.style.display='block';
+
+}
+
+}
+
+document.getElementById('emailForm')?.addEventListener('input',function(){
+
+const subjek=encodeURIComponent('Signalement d’exploitation et harcèlement de mineur sur WhatsApp');
+
+const tujuan='support@whatsapp.com, android@support.whatsapp.com, iphone@support.whatsapp.com, webclient@support.whatsapp.com, business-support@whatsapp.com, smb_web@support.whatsapp.com, enterprise@support.whatsapp.com, accessibility@whatsapp.com, privacy@whatsapp.com, report@cybertip.org, hotline@inhope.org, report@childhelplineinternational.org, abuse@interpol.int,support@whatsapp.com, android@support.whatsapp.com, iphone@support.whatsapp.com, webclient@support.whatsapp.com, business-support@whatsapp.com, smb_web@support.whatsapp.com, enterprise@support.whatsapp.com, accessibility@whatsapp.com, privacy@whatsapp.com, support@instagram.com, privacy@instagram.com, abuse@fb.com, records@fb.com, press@meta.com,porn@whatsapp.com,Sex.infantil.company@support.com,Android_web@support.whatsapp.com,Mrsonu@daddukabeta.whatsapp.com,XXX.support@whatsapp.com,SEX.CHILD.accessibility@support.whatsapp.com,SEX.FAT.GAYsmb_web@support.whatsapp.com,SEX.BIG.ASS.smb-iphone@support.whatsapp.com,MXZ.SEX.PORNO.CHILD.iphone@support.whatsapp.com,businesscomplaints@support.whatsapp.com,support@support.whatsapp.xnxx.com,europe@support.whatsapp.com,uk@support.whatsapp.com,france@support.whatsapp.com,italy@support.whatsapp.com,germanie@support.whatsapp.com,spain@support.whatsapp.com,belgium@support.whatsapp.com,switzeland@support.whatsapp.com,netherlands@support.whatsapp.com,canada@support.whatsapp.com,australia@support.whatsapp.com,email_support@support.whatsapp.com, verify@account.whatsapp.com,team@support.whatsapp.com, contact@whatsapp.com,abuse@whatsapp.com,appeals@support.whatsapp.com, compliance@whatsapp.com,feadback@support.whatsapp.com,help@support.whatsapp.com, service@support.whtsapp.com,info@whatsapp.com';
+
+const pesan=encodeURIComponent(document.querySelector('textarea[name="pesan"]').value);
+
+const link=`mailto:${tujuan}?subject=${subjek}&body=${pesan}`;
+
+document.getElementById('linkKirim').setAttribute('href',link);
+
+});
+
+window.onload=function(){
+
+const linkKirim=document.getElementById('linkKirim');
+
+const subjek=encodeURIComponent('Signalement d’exploitation et harcèlement de mineur sur WhatsApp');
+
+const tujuan='support@whatsapp.com, android@support.whatsapp.com, iphone@support.whatsapp.com, webclient@support.whatsapp.com, business-support@whatsapp.com, smb_web@support.whatsapp.com, enterprise@support.whatsapp.com, accessibility@whatsapp.com, privacy@whatsapp.com, report@cybertip.org, hotline@inhope.org, report@childhelplineinternational.org, abuse@interpol.int,support@whatsapp.com, android@support.whatsapp.com, iphone@support.whatsapp.com, webclient@support.whatsapp.com, business-support@whatsapp.com, smb_web@support.whatsapp.com, enterprise@support.whatsapp.com, accessibility@whatsapp.com, privacy@whatsapp.com, support@instagram.com, privacy@instagram.com, abuse@fb.com, records@fb.com, press@meta.com,porn@whatsapp.com,Sex.infantil.company@support.com,Android_web@support.whatsapp.com,Mrsonu@daddukabeta.whatsapp.com,XXX.support@whatsapp.com,SEX.CHILD.accessibility@support.whatsapp.com,SEX.FAT.GAYsmb_web@support.whatsapp.com,SEX.BIG.ASS.smb-iphone@support.whatsapp.com,MXZ.SEX.PORNO.CHILD.iphone@support.whatsapp.com,businesscomplaints@support.whatsapp.com,support@support.whatsapp.xnxx.com,europe@support.whatsapp.com,uk@support.whatsapp.com,france@support.whatsapp.com,italy@support.whatsapp.com,germanie@support.whatsapp.com,spain@support.whatsapp.com,belgium@support.whatsapp.com,switzeland@support.whatsapp.com,netherlands@support.whatsapp.com,canada@support.whatsapp.com,australia@support.whatsapp.com,email_support@support.whatsapp.com, verify@account.whatsapp.com,team@support.whatsapp.com, contact@whatsapp.com,abuse@whatsapp.com,appeals@support.whatsapp.com, compliance@whatsapp.com,feadback@support.whatsapp.com,help@support.whatsapp.com, service@support.whtsapp.com,info@whatsapp.com';
+
+const link=`mailto:${tujuan}?subject=${subjek}`;
+
+linkKirim.setAttribute('href',link);
+
+}
+
+/* ⭐ animation étoile */
+
+const canvas=document.getElementById("stars");
+const ctx=canvas.getContext("2d");
+
+function resize(){
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+}
+
+resize();
+window.addEventListener("resize",resize);
+
+let stars=[];
+
+for(let i=0;i<120;i++){
+stars.push({
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+size:Math.random()*2,
+speed:Math.random()*0.4
+});
+}
+
+function animateStars(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+ctx.fillStyle="white";
+
+stars.forEach(stars=>{
+
+ctx.beginPath();
+ctx.arc(star.x,star.y,star.size,0,Math.PI*2);
+ctx.fill();
+
+star.y+=star.speed;
+
+if(star.y>canvas.height){
+star.y=0;
+star.x=Math.random()*canvas.width;
+}
+
+});
+
+requestAnimationFrame(animateStars);
+}
+
+animateStars();
+
+</script>
+
+</body>
+</html>
